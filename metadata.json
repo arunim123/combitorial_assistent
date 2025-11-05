@@ -1,0 +1,5 @@
+{
+  "name": "Combinatorial Invention Assistant",
+  "description": "An application to generate new invention ideas by combining concepts from different lists, powered by Gemini.",
+  "requestFramePermissions": []
+}

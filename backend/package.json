@@ -1,0 +1,23 @@
+{
+  "name": "combinatorial-invention-assistant-backend",
+  "version": "1.0.0",
+  "description": "Backend server for the Combinatorial Invention Assistant",
+  "main": "server_rest.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server_rest.js"
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "express",
+    "react"
+  ],
+  "author": "AI",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
